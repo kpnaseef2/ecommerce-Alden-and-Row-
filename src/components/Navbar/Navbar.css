@@ -1,0 +1,438 @@
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 40px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  position: relative;
+  z-index: 100;
+}
+
+/* BRAND */
+
+.brand {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-decoration: none;
+  color: #222222;
+  white-space: nowrap;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444444;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #a68b68;
+}
+
+.nav-links a.active {
+  color: #222222;
+  font-weight: 600;
+}
+
+/* NAVBAR ICONS */
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-icons a {
+  display: flex;
+  align-items: center;
+  color: #222222;
+  transition: color 0.3s ease;
+}
+
+.nav-icons a:hover {
+  color: #a68b68;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  min-height: 75px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3edf8;
+  border-bottom: 1px solid #e5d9ed;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  gap: 25px;
+}
+
+/* Brand */
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 700;
+  color: #321e48;
+  text-decoration: none;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #4b3b57;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #754394;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #754394;
+  bottom: -7px;
+  left: 0;
+}
+
+/* Profile Link */
+.navbar > a[href="/profile"] {
+  color: #4b3b57;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.navbar > a[href="/profile"]:hover {
+  color: #754394;
+}
+
+/* Navbar Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-icon-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #321e48;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.nav-icon-link:hover {
+  color: #754394;
+  transform: translateY(-2px);
+}
+
+/* Cart and Wishlist Count */
+.nav-count {
+  position: absolute;
+  top: -9px;
+  right: -10px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #754394;
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+/* User Name */
+.user-name {
+  color: #321e48;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Logout Button */
+.logout-btn {
+  padding: 9px 18px;
+  border: 1px solid #754394;
+  border-radius: 5px;
+  background: transparent;
+  color: #754394;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #754394;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1000px) {
+  .navbar {
+    padding: 0 3%;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-icons {
+    gap: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 15px 4%;
+    gap: 15px;
+  }
+
+  .brand {
+    font-size: 23px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    padding: 10px 0 5px;
+    border-top: 1px solid #e5d9ed;
+  }
+
+  .nav-icons {
+    margin-left: auto;
+    gap: 13px;
+  }
+
+  .user-name {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 4%;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    gap: 22px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .nav-icons {
+    gap: 12px;
+  }
+
+  .logout-btn {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+}
+
+/* ICON LINKS */
+
+.nav-icon-link {
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  color: #222222;
+}
+
+.nav-icon-link svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.8;
+}
+
+/* CART AND WISHLIST COUNT */
+
+.nav-count {
+  position: absolute;
+  top: -9px;
+  right: -10px;
+
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background-color: #b8865b;
+  color: #ffffff;
+
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+/* USER NAME */
+
+.user-name {
+  font-size: 14px;
+  color: #222222;
+  white-space: nowrap;
+}
+
+/* LOGOUT BUTTON */
+
+.logout-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #222222;
+  transition: color 0.3s ease;
+}
+
+.logout-btn:hover {
+  color: #a68b68;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 992px) {
+  .navbar {
+    padding: 20px 25px;
+  }
+
+  .brand {
+    font-size: 25px;
+    letter-spacing: 3px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-icons {
+    gap: 18px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 18px 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .brand {
+    font-size: 23px;
+    letter-spacing: 3px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .nav-icons {
+    gap: 15px;
+  }
+
+  .nav-icon-link svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .user-name {
+    font-size: 12px;
+  }
+
+  .logout-btn {
+    font-size: 12px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 16px 14px;
+    gap: 15px;
+  }
+
+  .brand {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  .nav-icons {
+    gap: 13px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .nav-count {
+    min-width: 17px;
+    height: 17px;
+    font-size: 9px;
+  }
+}

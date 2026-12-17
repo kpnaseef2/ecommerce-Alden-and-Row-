@@ -1,0 +1,411 @@
+
+/* =================================
+   AURELIA - PREMIUM REGISTER PAGE
+================================= */
+
+.register-page {
+  box-sizing: border-box;
+  min-height: 105vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 50px 16px;
+
+  /* BACKGROUND IMAGE */
+  background:
+    linear-gradient(
+      rgba(35, 22, 45, 0.45),
+      rgba(35, 22, 45, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1687405182401-82dee764b3d2?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: #30223b;
+  font-family: "Poppins", sans-serif;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* =================================
+   REGISTER FORM
+================================= */
+
+.register-form {
+  box-sizing: border-box;
+
+  width: 100%;
+  max-width: 420px;
+
+  padding: 35px 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  border: 1px solid rgba(189, 139, 212, 0.35);
+  border-radius: 16px;
+
+  box-shadow:
+    0 15px 40px rgba(50, 30, 72, 0.15),
+    0 3px 10px rgba(50, 30, 72, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.register-form:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 20px 50px rgba(50, 30, 72, 0.20);
+}
+
+/* =================================
+   FORM HEADING
+================================= */
+
+.register-form h1 {
+  margin: 0;
+
+  color: #321E48;
+
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 600;
+
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+.register-form h1::after {
+  content: "";
+
+  display: block;
+
+  width: 55px;
+  height: 3px;
+
+  margin: 12px auto 5px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #321E48,
+    #BD8BD4
+  );
+}
+
+/* =================================
+   DESCRIPTION
+================================= */
+
+.register-form p {
+  margin: 0;
+
+  color: #81738C;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+/* =================================
+   LABELS
+================================= */
+
+.register-form label {
+  color: #493458;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
+.register-form input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+
+  padding: 13px 14px;
+
+  border: 1px solid #DFD1E7;
+  border-radius: 8px;
+
+  background: #FCFAFF;
+  color: #321E48;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.register-form input::placeholder {
+  color: #AAA0B3;
+}
+
+.register-form input:hover {
+  border-color: #BD8BD4;
+}
+
+.register-form input:focus {
+  outline: none;
+
+  border-color: #754394;
+
+  background: #FFFFFF;
+
+  box-shadow:
+    0 0 0 3px rgba(189, 139, 212, 0.18);
+}
+
+/* =================================
+   PASSWORD SHOW / HIDE
+================================= */
+
+.password-wrapper {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+
+  padding: 13px 45px 13px 14px;
+}
+
+/* EYE ICON BUTTON */
+
+.register-form .password-toggle {
+  position: absolute;
+
+  top: 50%;
+  right: 12px;
+
+  transform: translateY(-50%);
+
+  width: auto;
+  margin: 0;
+  padding: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 5px;
+
+  background: transparent;
+
+  color: #754394;
+
+  cursor: pointer;
+
+  box-shadow: none;
+
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.register-form .password-toggle:hover {
+  background: transparent;
+
+  color: #321E48;
+
+  transform: translateY(-50%) scale(1.12);
+}
+
+.register-form .password-toggle:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+/* =================================
+   REGISTER BUTTON
+================================= */
+
+.register-form > button:not(.password-toggle) {
+  width: 100%;
+
+  margin-top: 8px;
+  padding: 14px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(
+    135deg,
+    #321E48,
+    #754394
+  );
+
+  color: #FFFFFF;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+
+  letter-spacing: 0.4px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 15px rgba(50, 30, 72, 0.18);
+
+  transition: all 0.3s ease;
+}
+
+.register-form > button:not(.password-toggle):hover:not(:disabled) {
+  background: linear-gradient(
+    135deg,
+    #754394,
+    #321E48
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(50, 30, 72, 0.25);
+}
+
+.register-form > button:not(.password-toggle):active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.register-form > button:not(.password-toggle):disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =================================
+   ERROR MESSAGE
+================================= */
+
+.register-form [role="alert"] {
+  padding: 11px;
+
+  border: 1px solid #F0CBD8;
+  border-radius: 7px;
+
+  background: #FFF1F4;
+  color: #A52222;
+
+  font-size: 13px;
+  text-align: center;
+}
+
+/* =================================
+   LOGIN LINK
+================================= */
+
+.register-form a {
+  color: #754394;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-align: center;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.register-form a:hover {
+  color: #321E48;
+  text-decoration: underline;
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+.register-form :is(input, button, a):focus-visible {
+  outline: 2px solid #BD8BD4;
+  outline-offset: 3px;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .register-page {
+    min-height: 70vh;
+    padding: 40px 20px;
+    background-attachment: scroll;
+  }
+
+  .register-form {
+    max-width: 400px;
+    padding: 30px 25px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+  .register-page {
+    min-height: 75vh;
+    padding: 30px 15px;
+  }
+
+  .register-form {
+    padding: 27px 20px;
+    border-radius: 12px;
+  }
+
+  .register-form h1 {
+    font-size: 28px;
+  }
+
+  .register-form input {
+    padding: 12px;
+  }
+
+  .password-wrapper input {
+    padding: 12px 45px 12px 12px;
+  }
+
+  .register-form > button:not(.password-toggle) {
+    padding: 13px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .register-form,
+  .register-form *,
+  .register-form button {
+    transition: none;
+  }
+
+  .register-form:hover {
+    transform: none;
+  }
+}

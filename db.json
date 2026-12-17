@@ -1,0 +1,639 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Formal",
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=800"
+    },
+    {
+      "id": "2",
+      "name": "Linen",
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800"
+    },
+    {
+      "id": "3",
+      "name": "Branded",
+      "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=800"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic Pink Shirt",
+      "category": "Formal",
+      "price": 1299,
+      "stock": 8,
+      "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+      "isNewArrival": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": ""
+    },
+    {
+      "id": "2",
+      "name": "Classic White Oxford Shirt",
+      "category": "Formal",
+      "price": 1399,
+      "stock": 1,
+      "image": "https://www.charlestyrwhitt.com/dw/image/v2/AAWJ_PRD/on/demandware.static/-/Sites-ctshirts-master/default/dwe1da34d4/FOB0188WHT_FOLDED.jpg?sh=1200&sw=960",
+      "isNewArrival": false,
+      "description": "A crisp white Oxford shirt for office wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Sky Blue Poplin Shirt",
+      "category": "Formal",
+      "price": 1199,
+      "stock": 200,
+      "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/shirt/0/4/x/l-coskyblue03-tirmizi-original-imahq5pdeprd8hzu.jpeg?q=90",
+      "isNewArrival": false,
+      "description": "Slim fit shirt made from a fabric that minimises the need for ironing after washing. Regular collar with hidden buttons on the inside. Long sleeve finished with a buttoned cuff. Button-up front..",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Charcoal Slim Fit Shirt",
+      "category": "Formal",
+      "price": 1599,
+      "stock": 8,
+      "image": "https://assets.ajio.com/medias/sys_master/root1/20250718/iDTJ/687a3f305d4cb4138038ff09/-1117Wx1400H-410535328-cha-MODEL.jpg",
+      "isNewArrival": false,
+      "description": "A charcoal shirt with a slim cut for a clean, tailored look.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Premium Linen Shirt",
+      "category": "Linen",
+      "price": 1499,
+      "stock": 0,
+      "image": "https://celio.in/cdn/shop/files/156912-1762-DAFLIX_RED-WEB3-1.jpg?v=1793000671&width=400",
+      "isNewArrival": true,
+      "description": "A crisp white Oxford shirt for office wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Sand Linen Shirt",
+      "category": "Linen",
+      "price": 1699,
+      "stock": 9,
+      "image": "https://static.zara.net/assets/public/2f1f/ecd2/6f7047d3a32f/88dd37ff2012/01063431605-e1/01063431605-e1.jpg?ts=1783943510252&w=845",
+      "isNewArrival": true,
+      "description": "A sand-colored linen shirt for warm days and relaxed outfits.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Olive Linen Shirt",
+      "category": "Linen",
+      "price": 1799,
+      "stock": 19,
+      "image": "https://thetrouserlab.com/cdn/shop/files/911fb5ae-f970-4eec-883c-e64710f102ab.png?v=1789715644&width=1200",
+      "isNewArrival": false,
+      "description": "An olive linen shirt with a relaxed fit and a button front.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Ivory Short Sleeve Linen Shirt",
+      "category": "Linen",
+      "price": 1299,
+      "stock": 5,
+      "image": "https://thetrouserlab.com/cdn/shop/files/3f35ff5f-0d82-4ec5-809c-eb88040be99b.png?v=1789715970&width=1200",
+      "isNewArrival": false,
+      "description": "A short-sleeve ivory linen shirt for casual weekends.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Ivory Short Sleeve Linen Shirt",
+      "category": "Linen",
+      "price": 1299,
+      "stock": 5,
+      "image": "https://www.beyours.in/cdn/shop/files/Artboard11_277fd99b-3b57-4783-ac36-3b2ea7072c07.jpg?v=1776949778&width=1200",
+      "isNewArrival": false,
+      "description": "A short-sleeve ivory linen shirt for casual weekends.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "10",
+      "name": " Navy Signature Shirt",
+      "category": "Branded",
+      "price": 1899,
+      "stock": 10,
+      "image": "https://static.zara.net/assets/public/0684/74f4/bcc84730a4b2/4bd4034531d5/04331681982-e1/04331681982-e1.jpg?ts=1784557612144&w=845",
+      "isNewArrival": true,
+      "description": "A deep navy shirt from the AURÉLIA signature collection.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Burgundy Check Shirt",
+      "category": "Branded",
+      "price": 2000,
+      "stock": 10,
+      "image": "https://static.zara.net/assets/public/d8e3/f59b/c4f644f09781/9bd40c15b47b/09670167330-e1/09670167330-e1.jpg?ts=1791552092453&w=1332",
+      "isNewArrival": false,
+      "description": "A burgundy check shirt that pairs well with dark jeans or chinos.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "12",
+      "name": " Blue Stripe Shirt",
+      "category": "Branded",
+      "price": 1899,
+      "stock": 14,
+      "image": "https://static.zara.net/assets/public/80e2/50d0/af4c4ceca5db/2af6757681d9/06189485403-e2/06189485403-e2.jpg?ts=1784557599514&w=1332",
+      "isNewArrival": false,
+      "description": "A blue striped shirt for smart-casual outfits.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "13",
+      "name": " Black Signature Shirt",
+      "category": "Branded",
+      "price": 2000,
+      "stock": 19,
+      "image": "https://static.zara.net/assets/public/5190/be1d/a5fe4de0964d/231792ec0acd/07545720800-e1/07545720800-e1.jpg?ts=1789982553167&w=1332",
+      "isNewArrival": false,
+      "description": "A solid black shirt with a structured collar for evening wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Light Cream  Shirt",
+      "category": "Branded",
+      "price": 2999,
+      "stock": 5,
+      "image": "https://assets.digitalcontent.marksandspencer.app/image/upload/q_100,q_auto,f_auto,e_sharpen/w_550,h_715,q_auto,f_auto,e_sharpen/SD_03_T11_6113M_J0_X_EC_94",
+      "isNewArrival": false,
+      "description": "A solid cream  shirt with a structured collar for evening wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Grey Cotton Shirt",
+      "category": "Formal",
+      "price": 1999,
+      "stock": 5,
+      "image": "https://m.media-amazon.com/images/I/71iQuUrW-VL._AC_UY1100_.jpg",
+      "isNewArrival": false,
+      "description": "Plain Cotton Shirt for Men ",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Red Cotton  Shirt",
+      "category": "Formal",
+      "price": 1999,
+      "stock": 5,
+      "image": "https://m.media-amazon.com/images/I/81Fgz7YjrHL._AC_UY1100_.jpg",
+      "isNewArrival": false,
+      "description": "Plain Cotton Shirt for Men ",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Neta Cotton Mustard Linen Shirt",
+      "category": "Linen",
+      "price": 1299,
+      "stock": 4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNXUdrKlkLiFKHtnvCKe3kCg7Rc-aziTIAEs45z8GftJI2AsBoSpGPqzW5&s=10",
+      "isNewArrival": false,
+      "description": "premium Casual Wear ",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "18",
+      "name": " Purple Shirt",
+      "category": "Branded",
+      "price": 2000,
+      "stock": 5,
+      "image": "https://duchclothing.in/cdn/shop/files/purple_Men_s_formal_shirt_5.png?v=1790014043&width=1122",
+      "isNewArrival": false,
+      "description": " Imported Oxford Formal Shirt-Slim Fit ",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Test User",
+      "email": "user@gmail.com",
+      "password": "123456",
+      "isBlocked": false
+    },
+    {
+      "fullName": "naseef",
+      "email": "naseef@gmail.com",
+      "password": "naseef234",
+      "id": "UfS7V2KaXlo",
+      "isBlocked": true
+    },
+    {
+      "fullName": "sabith",
+      "email": "sabith@gmail.com",
+      "password": "sabith@123",
+      "id": "J76CzlP_gK0",
+      "isBlocked": false
+    },
+    {
+      "fullName": "anurag",
+      "email": "anurag@gmail.com",
+      "password": "anurag123",
+      "id": "MV0d1TKE-UY",
+      "isBlocked": false
+    },
+    {
+      "fullName": "lary",
+      "email": "lary@gmail.com",
+      "password": "lary123$",
+      "id": "3oqxRfqZ04s",
+      "isBlocked": false
+    },
+    {
+      "fullName": "arshad",
+      "email": "arshad@gmail.com",
+      "password": "arshad123",
+      "id": "hqtLt5zrCk0",
+      "isBlocked": false
+    },
+    {
+      "fullName": "naseef",
+      "email": "naseef1@gmail.com",
+      "password": "naseef123",
+      "id": "VXI_OIDGzOI"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "VXI_OIDGzOI",
+      "fullName": "naseef",
+      "email": "naseef1@gmail.com",
+      "phone": "8714167033",
+      "address": "kondotty paramban ",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic Pink Shirt",
+          "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+          "price": 1299,
+          "size": "M",
+          "quantity": 1,
+          "stock": 10
+        }
+      ],
+      "total": 1299,
+      "status": "Delivered",
+      "stockAdjusted": true,
+      "stockRestored": false,
+      "createdAt": "2026-12-11T12:51:56.612Z",
+      "id": "o1E0vnuB91o"
+    },
+    {
+      "userId": "VXI_OIDGzOI",
+      "fullName": "naseef kp",
+      "email": "naseef1@gmail.com",
+      "phone": "8113832222",
+      "address": "palakkal poolakuth house\nkarakkunnu, manjeri",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "2",
+          "name": "Classic White Oxford Shirt",
+          "image": "https://www.charlestyrwhitt.com/dw/image/v2/AAWJ_PRD/on/demandware.static/-/Sites-ctshirts-master/default/dwe1da34d4/FOB0188WHT_FOLDED.jpg?sh=1200&sw=960",
+          "price": 1399,
+          "size": "L",
+          "quantity": 1,
+          "stock": 2
+        }
+      ],
+      "total": 1399,
+      "status": "Shipped",
+      "stockAdjusted": true,
+      "stockRestored": false,
+      "createdAt": "2026-12-15T10:52:36.474Z",
+      "id": "8--VEN4PVeM"
+    },
+    {
+      "userId": "VXI_OIDGzOI",
+      "fullName": "naseef kp",
+      "email": "naseef1@gmail.com",
+      "phone": "8714167033",
+      "address": "palakkal poolakuth house\nkarakkunnu, manjeri",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "17",
+          "name": "Neta Cotton Mustard Linen Shirt",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNXUdrKlkLiFKHtnvCKe3kCg7Rc-aziTIAEs45z8GftJI2AsBoSpGPqzW5&s=10",
+          "price": 1299,
+          "size": "M",
+          "quantity": 1,
+          "stock": 5
+        }
+      ],
+      "total": 1299,
+      "status": "Pending",
+      "stockAdjusted": true,
+      "stockRestored": false,
+      "createdAt": "2026-12-15T15:37:20.156Z",
+      "id": "KBvpkEAm0bY"
+    },
+    {
+      "userId": "VXI_OIDGzOI",
+      "fullName": "naseef kp",
+      "email": "naseef1@gmail.com",
+      "phone": "8113832222",
+      "address": "palakkal poolakuth house\nkarakkunnu, manjeri",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic Pink Shirt",
+          "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+          "price": 1299,
+          "size": "M",
+          "quantity": 1,
+          "stock": 9
+        }
+      ],
+      "total": 1299,
+      "status": "Pending",
+      "stockAdjusted": true,
+      "stockRestored": false,
+      "createdAt": "2026-12-16T08:47:24.036Z",
+      "id": "Er4tlVBAQxw"
+    },
+    {
+      "userId": "MV0d1TKE-UY",
+      "fullName": "anurag",
+      "email": "anurag@gmail.com",
+      "phone": "8765432190",
+      "address": "ukhdjxebns ljkhcbn",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic Pink Shirt",
+          "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+          "price": 1299,
+          "size": "M",
+          "quantity": 1,
+          "stock": 8,
+          "cancelled": true,
+          "stockRestored": true
+        }
+      ],
+      "total": 0,
+      "status": "Cancelled",
+      "stockAdjusted": true,
+      "stockRestored": true,
+      "createdAt": "2026-12-17T06:57:22.355Z",
+      "id": "zZ27rYN5PZw"
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123"
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": "hqtLt5zrCk0",
+      "items": [],
+      "id": "JsLKzZIN4l8"
+    },
+    {
+      "userId": "UfS7V2KaXlo",
+      "items": [],
+      "id": "gSxUMlzrcAU"
+    },
+    {
+      "userId": "VXI_OIDGzOI",
+      "items": [
+        {
+          "id": "18",
+          "name": " Purple Shirt",
+          "category": "Branded",
+          "price": 2000,
+          "stock": 5,
+          "image": "https://duchclothing.in/cdn/shop/files/purple_Men_s_formal_shirt_5.png?v=1790014043&width=1122",
+          "isNewArrival": false,
+          "description": " Imported Oxford Formal Shirt-Slim Fit ",
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "17",
+          "name": "Neta Cotton Mustard Linen Shirt",
+          "category": "Linen",
+          "price": 1299,
+          "stock": 5,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNXUdrKlkLiFKHtnvCKe3kCg7Rc-aziTIAEs45z8GftJI2AsBoSpGPqzW5&s=10",
+          "isNewArrival": false,
+          "description": "premium Casual Wear ",
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "id": "lKO1cPYYt2c"
+    }
+  ],
+  "carts": [
+    {
+      "userId": "UfS7V2KaXlo",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic Pink Shirt",
+          "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+          "price": 1299,
+          "size": "L",
+          "quantity": 1,
+          "stock": 8
+        }
+      ],
+      "id": "VVQ6nOC7w4o"
+    },
+    {
+      "userId": "UfS7V2KaXlo",
+      "items": [],
+      "id": "aWdA1q4-8PU"
+    },
+    {
+      "userId": "hqtLt5zrCk0",
+      "items": [],
+      "id": "w6EGNQO_08w"
+    },
+    {
+      "userId": "hqtLt5zrCk0",
+      "items": [],
+      "id": "Aw2Xt-P_CEE"
+    },
+    {
+      "userId": "e4eMEDRYVdc",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic Pink Shirt",
+          "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+          "price": 1299,
+          "size": "M",
+          "quantity": 2,
+          "stock": 4
+        }
+      ],
+      "id": "AwH8JMnNfyI"
+    },
+    {
+      "userId": "e4eMEDRYVdc",
+      "items": [],
+      "id": "2cgSQb91KP0"
+    },
+    {
+      "userId": "EB4AdDAXK3o",
+      "items": [],
+      "id": "i73w6DEqSF8"
+    },
+    {
+      "userId": "EB4AdDAXK3o",
+      "items": [],
+      "id": "X-GQyU1j5qc"
+    },
+    {
+      "userId": "VXI_OIDGzOI",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic Pink Shirt",
+          "image": "https://images.meesho.com/images/products/1090400250/jjg9g_512.avif?width=512",
+          "price": 1299,
+          "size": "M",
+          "quantity": 1,
+          "stock": 9
+        }
+      ],
+      "id": "htDHdNK7eCM"
+    },
+    {
+      "userId": "VXI_OIDGzOI",
+      "items": [],
+      "id": "PzAHW5hVF0c"
+    },
+    {
+      "userId": "MV0d1TKE-UY",
+      "items": [],
+      "id": "JriaB8Z2zMs"
+    },
+    {
+      "userId": "MV0d1TKE-UY",
+      "items": [],
+      "id": "qwQ7VYrML7Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

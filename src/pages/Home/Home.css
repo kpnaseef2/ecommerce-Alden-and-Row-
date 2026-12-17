@@ -1,0 +1,309 @@
+
+/* =================================
+   HOME PAGE
+================================= */
+
+.home-page {
+  width: 100%;
+  overflow: hidden;
+  color: #22201e;
+  background-color: #faf7f2;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.home-page .hero {
+  min-height: 480px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  color: white;
+  background-color: #22201e;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.82) 0%,
+      rgba(0, 0, 0, 0.55) 40%,
+      rgba(0, 0, 0, 0.08) 100%
+    ),
+    url("https://cdn.shopify.com/s/files/1/0536/3594/0515/files/woolmark_clean_78f3020300.jpg?v=1794938127&width=1997&quality=70");
+
+  background-size: cover;
+  background-position: 75% 25%;
+  background-repeat: no-repeat;
+}
+
+.home-page .hero-content {
+  max-width: 550px;
+  position: relative;
+  z-index: 1;
+}
+
+.home-page .hero-content span {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.home-page .hero-content h1 {
+  margin: 16px 0;
+  font-family: Georgia, serif;
+  font-size: 54px;
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+.home-page .hero-content p {
+  max-width: 450px;
+  margin: 0 0 24px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.home-page .shop-btn,
+.home-page .view-all-btn {
+  display: inline-block;
+  padding: 13px 26px;
+  background-color: #795838;
+  color: white;
+  text-decoration: none;
+  border: 1px solid #795838;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.home-page .shop-btn:hover,
+.home-page .view-all-btn:hover {
+  background-color: #60452c;
+  border-color: #60452c;
+  transform: translateY(-3px);
+}
+
+.home-page .view-all-btn {
+  margin-top: 30px;
+}
+
+/* =================================
+   CATEGORIES SECTION
+================================= */
+
+.home-page .categories {
+  padding: 55px 6%;
+  text-align: center;
+  background-color: #faf7f2;
+}
+
+.home-page .categories h2,
+.home-page .new-arrivals h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.home-page .category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.home-page .category-card {
+  display: block;
+  background-color: white;
+  border: 1px solid #e2d8cb;
+  color: #22201e;
+  text-decoration: none;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.home-page .category-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(60, 40, 20, 0.12);
+}
+
+.home-page .category-image {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+}
+
+.home-page .category-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.home-page .category-card:hover .category-image img {
+  transform: scale(1.06);
+}
+
+.home-page .category-card h3 {
+  margin: 0;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* =================================
+   NEW ARRIVALS
+================================= */
+
+.home-page .new-arrivals {
+  padding: 55px 6%;
+  text-align: center;
+  background-color: #f2eae0;
+}
+
+.home-page .arrival-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+  background-color: #faf7f2;
+  border-bottom: 1px solid #e2d8cb;
+}
+
+.navbar .nav-links a {
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-links a.active,
+.navbar .nav-links a:hover,
+.navbar .nav-icons a:hover {
+  color: #795838;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  background-color: #22201e;
+  color: white;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 768px) {
+
+  .home-page .hero {
+    min-height: 380px;
+    padding: 35px 6%;
+    background-position: 75% 25%;
+  }
+
+  .home-page .hero-content {
+    max-width: 450px;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .home-page .hero-content p {
+    font-size: 14px;
+  }
+
+  .home-page .category-grid,
+  .home-page .arrival-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-page .category-image {
+    height: 220px;
+  }
+
+  .home-page .categories,
+  .home-page .new-arrivals {
+    padding: 40px 5%;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+  .home-page .hero {
+    min-height: 350px;
+    padding: 30px 6%;
+
+    background-position: 75% 25%;
+    background-size: cover;
+  }
+
+  .home-page .hero-content {
+    max-width: 100%;
+  }
+
+  .home-page .hero-content span {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .home-page .hero-content p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .home-page .shop-btn,
+  .home-page .view-all-btn {
+    padding: 11px 20px;
+    font-size: 13px;
+  }
+
+  .home-page .categories h2,
+  .home-page .new-arrivals h2 {
+    font-size: 26px;
+  }
+
+  .home-page .category-grid,
+  .home-page .arrival-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .home-page .category-image {
+    height: 180px;
+  }
+
+  .home-page .category-card h3 {
+    padding: 12px 8px;
+    font-size: 15px;
+  }
+
+  .home-page .categories,
+  .home-page .new-arrivals {
+    padding: 35px 4%;
+  }
+}

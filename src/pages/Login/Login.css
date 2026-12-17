@@ -1,0 +1,208 @@
+
+.login-page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+
+  background-color: #2b2119;
+  background-image:
+    linear-gradient(
+      rgba(43, 33, 25, 0.55),
+      rgba(43, 33, 25, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1687405182401-82dee764b3d2?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Login Form */
+
+.login-form {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 400px;
+
+  display: grid;
+  gap: 12px;
+
+  padding: clamp(24px, 5vw, 36px);
+
+  background-color: #faf7f2;
+  color: #2b2119;
+
+  border: 1px solid #e2d8cb;
+  border-radius: 12px;
+
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+
+.login-form h1 {
+  margin: 0 0 8px;
+  text-align: center;
+
+  font-family: Georgia, serif;
+  font-size: 36px;
+}
+
+/* Labels */
+
+.login-form label {
+  font-weight: 600;
+}
+
+/* Inputs */
+
+.login-form input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+
+  padding: 12px;
+
+  border: 1px solid #b8aa9c;
+  border-radius: 6px;
+
+  font: inherit;
+
+  background-color: white;
+  color: #2b2119;
+}
+
+/* Password Wrapper */
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Password Input */
+
+.password-wrapper input {
+  padding-right: 45px;
+}
+
+/* Show / Hide Password Icon */
+
+.login-form .password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+
+  transform: translateY(-50%);
+
+  width: auto;
+  min-width: auto;
+
+  margin: 0;
+  padding: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+
+  color: #795838;
+
+  cursor: pointer;
+}
+
+.login-form .password-toggle:hover {
+  background: transparent;
+  color: #60452c;
+}
+
+.login-form .password-toggle:focus-visible {
+  outline: 2px solid #795838;
+  outline-offset: 2px;
+}
+
+/* Login Button */
+
+.login-form button[type="submit"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+
+  margin-top: 6px;
+  padding: 12px;
+
+  background-color: #795838;
+  border: 1px solid #795838;
+  border-radius: 6px;
+
+  color: white;
+  font: inherit;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.login-form button[type="submit"]:hover:not(:disabled) {
+  background-color: #60452c;
+}
+
+.login-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* General Error Message */
+
+.login-form [role="alert"] {
+  margin: 0;
+  color: #a52222;
+}
+
+/* Blocked Account Error */
+
+.login-form .login-error {
+  margin: 0;
+  padding: 12px;
+
+  color: #a52222;
+  background-color: #fee2e2;
+
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Register Link */
+
+.login-form a {
+  text-align: center;
+  color: #60452c;
+  text-decoration: underline;
+}
+
+/* Focus Effects */
+
+.login-form :is(input, button, a):focus-visible {
+  outline: 2px solid #795838;
+  outline-offset: 3px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+  .login-form {
+    max-width: 100%;
+    padding: 24px 20px;
+  }
+
+  .login-form h1 {
+    font-size: 30px;
+  }
+}

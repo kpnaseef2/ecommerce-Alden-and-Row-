@@ -1,0 +1,382 @@
+
+/* =====================================
+   ADMIN PRODUCTS PAGE
+===================================== */
+
+.admin-products-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+  color: #321e48;
+  background: #F3EDF8;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* =====================================
+   PRODUCTS HEADING
+===================================== */
+
+.products-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.products-heading h2 {
+  margin: 0 0 6px;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  color: #321e48;
+}
+
+.products-heading p {
+  color: #777;
+  margin: 0;
+  font-size: 14px;
+}
+
+.products-heading button {
+  background: #754394;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.products-heading button:hover {
+  background: #321e48;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(50, 30, 72, 0.15);
+}
+
+/* =====================================
+   PRODUCTS SEARCH
+===================================== */
+
+.products-toolbar {
+  margin-bottom: 20px;
+}
+
+.products-toolbar input {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px 15px;
+  border: 1px solid #D8C1E2;
+  border-radius: 8px;
+  background: white;
+  color: #321e48;
+  font-family: "DM Sans", sans-serif;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+.products-toolbar input:focus {
+  border-color: #754394;
+  box-shadow: 0 0 0 3px rgba(117, 67, 148, 0.12);
+}
+
+.products-toolbar input::placeholder {
+  color: #A89BB0;
+}
+
+/* =====================================
+   PRODUCTS TABLE WRAPPER
+===================================== */
+
+.products-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #E2D3EA;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(50, 30, 72, 0.05);
+}
+
+/* =====================================
+   PRODUCTS TABLE
+===================================== */
+
+.admin-products-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.admin-products-table th,
+.admin-products-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-products-table th {
+  background: #f3edf8;
+  color: #321e48;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-products-table td {
+  color: #4B3A58;
+  font-size: 14px;
+}
+
+.admin-products-table tbody tr {
+  transition: background 0.3s ease;
+}
+
+.admin-products-table tbody tr:hover {
+  background: #FAF7FC;
+}
+
+.admin-products-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =====================================
+   PRODUCT IMAGE
+===================================== */
+
+.admin-product-image {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 7px;
+  border: 1px solid #E2D3EA;
+  background: #F3EDF8;
+}
+
+/* =====================================
+   EDIT AND DELETE BUTTONS
+===================================== */
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 7px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.edit-btn {
+  background: #eee3f5;
+  color: #754394;
+}
+
+.edit-btn:hover {
+  background: #754394;
+  color: white;
+}
+
+.delete-btn {
+  background: #ffe5e5;
+  color: #c62828;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+  color: white;
+}
+
+/* =====================================
+   ADMIN ERROR
+===================================== */
+
+.admin-error {
+  color: #c62828;
+  background: #FFF0F0;
+  border: 1px solid #F3CACA;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* =====================================
+   EMPTY PRODUCTS
+===================================== */
+
+.no-products {
+  text-align: center !important;
+  padding: 30px !important;
+  color: #81738C;
+}
+
+/* =====================================
+   ADMIN PRODUCTS PAGINATION
+===================================== */
+
+.admin-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.pagination-numbers {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* PREVIOUS AND NEXT BUTTONS */
+
+.pagination-btn,
+.pagination-number {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+
+  background: #FFFFFF;
+  color: #321E48;
+
+  border: 1px solid #D8C1E2;
+  border-radius: 8px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.pagination-btn:hover:not(:disabled),
+.pagination-number:hover {
+  background: #754394;
+  color: #FFFFFF;
+  border-color: #754394;
+  transform: translateY(-2px);
+}
+
+/* ACTIVE PAGE */
+
+.pagination-number.active {
+  background: #321E48;
+  color: #FFFFFF;
+  border-color: #321E48;
+  box-shadow: 0 4px 10px rgba(50, 30, 72, 0.2);
+}
+
+/* DISABLED BUTTON */
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================
+   PAGINATION INFORMATION
+===================================== */
+
+.pagination-info {
+  margin-top: 15px;
+  text-align: center;
+  color: #81738C;
+  font-size: 13px;
+}
+
+/* =====================================
+   LOADING
+===================================== */
+
+.admin-products-page > p {
+  color: #754394;
+  font-size: 14px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+  .admin-products-page {
+    padding: 22px;
+  }
+
+  .products-heading h2 {
+    font-size: 27px;
+  }
+
+  .products-table-wrapper {
+    border-radius: 10px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 500px) {
+
+  .admin-products-page {
+    padding: 15px;
+  }
+
+  .products-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .products-heading h2 {
+    font-size: 25px;
+  }
+
+  .products-heading button {
+    padding: 10px 15px;
+  }
+
+  .products-toolbar input {
+    max-width: 100%;
+  }
+
+  .admin-pagination {
+    gap: 5px;
+  }
+
+  .pagination-numbers {
+    gap: 4px;
+  }
+
+  .pagination-btn,
+  .pagination-number {
+    min-width: 34px;
+    height: 36px;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+
+  .pagination-info {
+    font-size: 12px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
